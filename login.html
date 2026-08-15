@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body><nav>
+    <a href="index.html">Home</a> |
+    <a href="courses.html">Courses</a> |
+    <a href="login.html">Login</a> |
+    <a href="teachers.html">Teachers</a> |
+    <a href="notes.html">Notes</a> |
+    <a href="quiz.html">Quiz</a> |
+    <a href="contact.html">Contact</a>
+</nav>
+
+<br><br>
+
+    <h1>Student Login</h1>
+
+    <form onsubmit="return loginUser()">
+
+        <label>Username:</label>
+        <input type="text" id="username" placeholder="Enter Username">
+
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <br><br>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+
+        function loginUser() {
+
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            if (username === "" || password === "") {
+
+                document.getElementById("message").innerHTML =
+                    "Please enter Username and Password.";
+
+                return false;
+            }
+
+            document.getElementById("message").innerHTML =
+                "Login information entered successfully!";
+
+            return false;
+        }
+
+    </script>
+
+</body>
+
+</html>

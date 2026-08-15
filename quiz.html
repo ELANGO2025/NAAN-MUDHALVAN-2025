@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz - Computer Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="login.html">Login</a>
+        <a href="notes.html">Notes</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h1 class="main-title">Computer Quiz</h1>
+
+    <form id="quizForm" style="text-align:center;">
+        <p>1. What does CPU stand for?</p>
+        <input type="radio" name="q1" value="correct"> Central Processing Unit<br>
+        <input type="radio" name="q1" value="wrong"> Computer Power Unit<br>
+
+        <p>2. HTML stands for?</p>
+        <input type="radio" name="q2" value="correct"> Hyper Text Markup Language<br>
+        <input type="radio" name="q2" value="wrong"> High Tech Machine Language<br>
+
+        <br><button type="button" onclick="checkQuiz()">Submit Quiz</button>
+        <h2 id="result"></h2>
+    </form>
+
+    <footer>
+        <p>© 2026 Computer Learning Website. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function checkQuiz() {
+            let score = 0;
+            if(document.querySelector('input[name="q1"]:checked')?.value == "correct") score++;
+            if(document.querySelector('input[name="q2"]:checked')?.value == "correct") score++;
+            document.getElementById("result").innerText = "Your Score: " + score + "/2";
+        }
+    </script>
+
+</body>
+</html>
